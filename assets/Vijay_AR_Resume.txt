@@ -1,0 +1,41 @@
+VIJAY A R
+AI & Data Science Graduate | Aspiring Data Analyst | Python Developer
+Location: India
+Email: Add your professional email address
+LinkedIn: Add your LinkedIn profile URL
+GitHub: Add your GitHub profile URL
+
+PROFILE
+Artificial Intelligence and Data Science graduate interested in data analytics, machine learning, Python programming, and building practical technology solutions.
+
+EDUCATION
+Bachelor of Engineering in Artificial Intelligence and Data Science
+Coorg Institute of Technology
+
+INTERNSHIP
+Python and Machine Learning Intern — Contriver
+Practical experience with Python programming, machine learning concepts, data preprocessing and analysis, technical projects, and problem solving.
+
+SELECTED PROJECTS
+Eye Tracking Cursor Control
+Computer vision project using eye movement tracking to control a computer cursor.
+Technologies: Python, Computer Vision, Machine Learning
+
+Document Fraud Detection
+Machine learning project to identify potentially fraudulent documents through data analysis and automated detection.
+Technologies: Python, Machine Learning, Data Processing
+
+Child Labour Hotspot Identification
+Data-driven project focused on identifying geographical hotspots using data analysis and machine learning.
+Technologies: Python, Machine Learning, Data Visualization
+
+SKILLS
+Programming: Python, SQL, JavaScript, C
+Data Analytics: Microsoft Excel, Power BI, NumPy, Pandas, Matplotlib
+AI & Machine Learning: Machine Learning, Data Preprocessing, Exploratory Data Analysis, Model Training, Basic Deep Learning
+Tools: Git, GitHub, VS Code, Jupyter Notebook, MySQL
+
+CAREER INTERESTS
+Data Analytics, Artificial Intelligence, Machine Learning, Software Development
+
+Note: Replace contact placeholders and add relevant dates, links, and verified details before sending this résumé to employers.
