@@ -6,23 +6,19 @@ A responsive, single-page portfolio built with semantic HTML, CSS, and vanilla J
 
 Open `index.html` in a browser, or run `python -m http.server 8000` from this folder and visit [http://localhost:8000](http://localhost:8000).
 
-## Publish at `https://vijay43679.github.io`
+## Published site
 
-1. Sign in to GitHub as `Vijay43679` and create a **public** repository named exactly `vijay43679.github.io`.
-2. In this folder, open a terminal and run:
+This portfolio is published at [https://vijay43679.github.io](https://vijay43679.github.io) from the public [`Vijay43679/Vijay43679.github.io`](https://github.com/Vijay43679/Vijay43679.github.io) repository. GitHub Pages deploys the `main` branch from the repository root.
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Publish portfolio"
-   git branch -M main
-   git remote add origin https://github.com/Vijay43679/vijay43679.github.io.git
-   git push -u origin main
-   ```
+To publish future changes, run these commands in this folder:
 
-   If Git reports that a remote named `origin` already exists, use `git remote set-url origin https://github.com/Vijay43679/vijay43679.github.io.git` before pushing. If Git asks for your identity, configure `user.name` and `user.email` first. GitHub may prompt you to authenticate in a browser.
-3. In the repository on GitHub, open **Settings → Pages**. Select **Deploy from a branch**, choose `main` and `/(root)`, then save. (If that option is unavailable or Pages is already active, verify the selected branch and folder.)
-4. Wait for the Pages deployment to finish under the repository’s **Actions** tab. The site URL is [https://vijay43679.github.io](https://vijay43679.github.io).
+```bash
+git add .
+git commit -m "Update portfolio"
+git push
+```
+
+GitHub Pages deploys each push to `main`. You can check progress under the repository’s **Actions** tab.
 
 ## Before sharing
 
